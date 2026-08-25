@@ -85,7 +85,7 @@ Nourhan Hamze and Karim Al Zahabi jointly developed the project, collaborating a
 
 ## Drone videos playlist
 
-[![Scan the QR code to open the ResQDrones video playlist](assets/drone-videos-qr.png)](https://www.youtube.com/playlist?list=PLRzBk2pJOBsqiwI6xcmGZ6sox44zTUHjG)
+[![Scan the QR code to open the ResQDrones video playlist](assets/drone-videos-playlist-qr.png)](https://www.youtube.com/playlist?list=PLRzBk2pJOBsqiwI6xcmGZ6sox44zTUHjG)
 
 Scan or click the QR code to view the project flight and testing videos.
 
