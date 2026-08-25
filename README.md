@@ -82,9 +82,6 @@ Nourhan Hamze and Karim Al Zahabi jointly developed the project, collaborating a
 - Calibration, thrust measurement, and flight testing
 - Technical documentation and project presentation
 
-## Demonstration
-
-[Watch the ResQDrones project demonstration on YouTube](https://youtu.be/mBE89LbeAhg)
 
 ## Recognition
 
